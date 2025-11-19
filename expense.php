@@ -419,7 +419,7 @@ function h($s){ return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
     <table>
         <tr>
             <th>Sr.No</th>
-            <th>Date</th>
+            <th>Date oj</th>
             <th>Category</th>
             <th>Amount</th>
             <th>Payment Mode</th>
